@@ -53,20 +53,6 @@
           </div>
         </div>
       </div>
-
-      <div class="text-center mt-10">
-        <p class="text-sm text-base-content/70 mb-3">
-          Want the full thesis on how automated trading solves the Universal Basic Income problem?
-        </p>
-        <a
-          href="https://github.com/christonomous/CodeCapitalFreedom"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="btn btn-outline btn-sm rounded-full px-6"
-        >
-          Read the Book: Code, Capital &amp; Freedom →
-        </a>
-      </div>
     </div>
   </section>
 </template>

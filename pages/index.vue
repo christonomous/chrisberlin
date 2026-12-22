@@ -15,6 +15,7 @@
     <TimelineSection />
     <OfferSection />
     <DifferentiatorsSection />
+    <BookShowcaseSection />
     <WorkHighlights />
     <SocialLinks />
     <FooterSection />
@@ -31,6 +32,7 @@ import DifferentiatorsSection from '~/components/trading/DifferentiatorsSection.
 import WorkHighlights from '~/components/WorkHighlights.vue'
 import FooterSection from '~/components/FooterSection.vue'
 import AiDefiIntersectSection from '~/components/AiDefiIntersectSection.vue'
+import BookShowcaseSection from '~/components/BookShowcaseSection.vue'
 import AOS from 'aos'
 import 'aos/dist/aos.css'
 
